@@ -51,6 +51,62 @@ El proyecto aplica estructuras de datos y algoritmos para optimizar el procesami
 - `util/`: Funciones auxiliares y procesamiento de archivos.
 - `vista/`: Interfaces gráficas desarrolladas con Java Swing.
 
+## Requisitos del sistema
+
+- Java Development Kit (JDK) 23.
+- Apache NetBeans IDE compatible con Java 23.
+- Apache Ant.
+- Git (opcional).
+
+El proyecto no requiere librerías externas adicionales según su configuración de compilación.
+
+## Instalación y ejecución
+
+### Opción 1: Ejecutar desde NetBeans
+
+1. Descargar o clonar el repositorio:
+
+   ```bash
+   git clone https://github.com/Aylin1344/SolarTech.git
+   ```
+
+2. Abrir Apache NetBeans.
+3. Seleccionar File > Open Project.
+4. Seleccionar la carpeta SolarTech.
+5. Verificar que el proyecto utilice JDK 23.
+6. Mantener el archivo cotizaciones.csv en la raíz del proyecto.
+7. Seleccionar Clean and Build Project.
+8. Ejecutar el proyecto presionando F6.
+
+La clase principal del sistema es `vista.FrmLogin`.
+
+### Opción 2: Ejecutar desde la terminal
+
+Con Java 23 y Apache Ant instalados, ingresar a la carpeta del proyecto y ejecutar:
+
+```bash
+ant clean jar
+```
+
+Posteriormente:
+
+```bash
+java -jar dist/SistemaSolarTech.jar
+```
+
+## Configuración técnica
+
+| Componente | Detalle |
+|---|---|
+| Lenguaje | Java 23 |
+| Interfaz gráfica | Java Swing |
+| Compilación | Apache Ant |
+| IDE | Apache NetBeans |
+| Clase principal | vista.FrmLogin |
+| Archivo ejecutable | SistemaSolarTech.jar |
+| Codificación | UTF-8 |
+| Almacenamiento | Archivo CSV |
+
 ## Contexto académico
 
 Proyecto desarrollado en el curso de Análisis y Diseño de Algoritmos de la carrera de Ingeniería de Sistemas e Informática de la Universidad Tecnológica del Perú (UTP).
