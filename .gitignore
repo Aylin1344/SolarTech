@@ -1,0 +1,23 @@
+
+# Archivos compilados
+build/
+dist/
+out/
+*.class
+
+# Configuraciones locales
+.idea/
+*.iml
+nbproject/private/
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Credenciales
+.env
+.env.local
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
